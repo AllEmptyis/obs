@@ -305,6 +305,8 @@ Mon Aug 10 04:29:58 UTC-9 2026
 	- 생성된 파일에 압축 풀기
 - grep -vi "debug" app.log
 	- 특정 문자 대소문자 상관 없이 제외
+- grep -w "PI" syslog
+	- 해당 키워드만 정확하게 검색
 
 # 모델
 **- PAS-K K2 Series 모델은 다음과 같습니다.**
