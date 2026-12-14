@@ -105,8 +105,7 @@
               "title": "PAS-K 기술 지원 관련"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -229,7 +228,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "서버 원격 접속.md",
+                "file": "2026_todo/2026-W51.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -279,8 +278,9 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "ed29d0e14355e40e",
+  "active": "17ff24a7f07d50df",
   "lastOpenFiles": [
+    "서버 원격 접속.md",
     "2026_todo/2026-W51.md",
     "PAS-K/PAS-K 기술 지원 관련.md",
     "PAS-K/PAS-K Standard_SLB.md",
@@ -288,7 +288,6 @@
     "HCI std 교육.md",
     "명령어/R플랫폼 명령어.md",
     "기타/패스워드 초기화 방법 정리.md",
-    "서버 원격 접속.md",
     "2026_todo/2026-W50.md",
     "2026_todo/2026-W49.md",
     "2026_todo/2026-W48.md",
