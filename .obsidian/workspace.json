@@ -29,10 +29,25 @@
               "state": {
                 "file": "2026_todo/2026-W52.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "2026-W52"
+            }
+          },
+          {
+            "id": "ac7438cc5cf1d32a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "릴리즈 노트 1.16.2"
             }
           },
           {
@@ -106,7 +121,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -275,11 +290,10 @@
       "templates:템플릿 삽입": false,
       "command-palette:명령어 팔레트 열기": false,
       "omnisearch:Omnisearch": false,
-      "obsidian-git:Open Git source control": false,
-      "periodic-notes:Open this week": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5f028bbaacb34f42",
+  "active": "ac7438cc5cf1d32a",
   "lastOpenFiles": [
     "2026_todo/2026-W51.md",
     "PAS-K/PAS-K 기술 지원 관련.md",
