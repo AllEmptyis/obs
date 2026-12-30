@@ -93,8 +93,11 @@
               "type": "markdown",
               "state": {
                 "file": "기타/패스워드 초기화 방법 정리.md",
-                "mode": "source",
-                "source": false
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "패스워드 초기화 방법 정리"
@@ -117,7 +120,8 @@
               "title": "PAS-K 기술 지원 관련"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -240,7 +244,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2027_todo/2027-W01.md",
+                "file": "PAS-K/PAS-K 기술 지원 관련.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -290,17 +294,18 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "17ff24a7f07d50df",
+  "active": "8f52e80410620345",
   "lastOpenFiles": [
-    "PAS-K/PAS-K 기술 지원 관련.md",
-    "2027_todo/2027-W01.md",
+    "기타/패스워드 초기화 방법 정리.md",
     "서버 원격 접속.md",
+    "스토리지.md",
+    "2027_todo/2027-W01.md",
+    "PAS-K/PAS-K 기술 지원 관련.md",
     "2026_todo/2026-W52.md",
     "2027_todo",
     "2026_todo/2026-W51.md",
     "명령어/R플랫폼 명령어.md",
     "2026_todo/2026-W50.md",
-    "기타/패스워드 초기화 방법 정리.md",
     "PAS-K/PAS-K Standard_SLB.md",
     "기능 검증/TiController Rocky Linux 마이그레이션.md",
     "HCI std 교육.md",
