@@ -117,7 +117,8 @@
               "title": "PAS-K 기술 지원 관련"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -240,7 +241,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2027_todo/2027-W01.md",
+                "file": "PAS-K/PAS-K 기술 지원 관련.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -290,11 +291,11 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "17ff24a7f07d50df",
+  "active": "8f52e80410620345",
   "lastOpenFiles": [
+    "2027_todo/2027-W01.md",
     "서버 원격 접속.md",
     "PAS-K/PAS-K 기술 지원 관련.md",
-    "2027_todo/2027-W01.md",
     "2026_todo/2026-W52.md",
     "2027_todo",
     "2026_todo/2026-W51.md",
